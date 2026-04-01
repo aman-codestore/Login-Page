@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(192, 44, 44);
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 140px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    height: 350px;
+    width: 500px;
+    background-color: aliceblue;
+    box-shadow: 5px 5px 10px;
+    border-radius: 5px;
+}
+
+h3{
+    background-color: rgb(255, 0, 0);
+    display: inline-block;
+    width: 490px;
+    height: 50px;
+    margin: 0 0 20px 0px;
+    padding: 25px 0px 0px 10px;
+    color: white;
+    border-radius: 5px 5px 0 0;
+    font-size: 25px;
+}
+
+label{
+    margin-left: 20px;
+}
+
+input{
+    margin-left: 20px;
+    width: 450px;
+}
+
+p{
+    margin-left: 20px;
+    position: relative;
+    top: -15px;
+    font-size: 14px;
+    font-weight: 200;
+    color: rgb(150, 147, 147);
+}
+
+button{
+    position: relative;
+    left: 44%;
+    height: 40px;
+    width: 90px;
+    border: none;
+    background-color: rgb(243, 82, 73);
+    color: white;
+    font-size: 20px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 10px black;
+}
